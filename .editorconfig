@@ -1,0 +1,11 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.{kt,kts}]
+max_line_length = 120
+# Compose 화면 함수는 대문자로 시작한다. Android 공식 안내를 따른다.
+ktlint_function_naming_ignore_when_annotated_with = Composable

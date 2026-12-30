@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 개발할 때만 내 컴퓨터의 http 서버에 접속한다. -->
+    <application android:networkSecurityConfig="@xml/network_security_config" />
+</manifest>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">맵시</string>
+
+    <string name="today">오늘</string>
+    <string name="go_today">오늘로</string>
+    <string name="open_alarm">아침 알림 시간</string>
+    <string name="open_calendar">캘린더 열기</string>
+    <string name="outfit_description">%1$s 추천 옷차림: %2$s</string>
+    <string name="previous_day">전날 보기</string>
+    <string name="next_day">다음 날 보기</string>
+    <string name="no_photo_today">오늘은 옷 사진을 준비하지 못해서 색과 이름으로 알려드려요.</string>
+    <string name="no_photo_past">이날은 옷 사진을 준비하지 못해서 색과 이름으로 알려드려요.</string>
+    <string name="source_default">날씨 기상청</string>
+
+    <string name="preparing_title">오늘 옷차림을\n준비하고 있어요</string>
+    <string name="preparing_detail">준비되면 이 자리에 보여드려요. 지난 옷차림은 캘린더에서 볼 수 있어요.</string>
+    <string name="missing_title">이날의 옷차림이\n없어요</string>
+    <string name="missing_detail">캘린더에서 다른 날을 골라 주세요.</string>
+    <string name="failed_title">옷차림을\n불러오지 못했어요</string>
+    <string name="failed_detail">인터넷 연결을 확인하고 다시 시도해 주세요.</string>
+    <string name="retry">다시 시도</string>
+
+    <string name="calendar_title">그날의 %1$s</string>
+    <string name="calendar_failed_title">캘린더를\n불러오지 못했어요</string>
+    <string name="close_calendar">캘린더 닫기</string>
+    <string name="month_title">%1$d월</string>
+    <string name="year_month_title">%1$d년 %2$d월</string>
+    <string name="full_moon">보름</string>
+    <string name="day_without_record">%1$s, 기록 없음</string>
+    <string name="day_with_weather">%1$s, 낮 %2$s, %3$s</string>
+
+    <string name="alarm_title">아침 알림</string>
+    <string name="alarm_morning">오전</string>
+    <string name="alarm_hour">시</string>
+    <string name="alarm_minute">분</string>
+    <string name="alarm_off">알림을 켜면 아침마다 옷차림을 보내드려요</string>
+    <string name="alarm_on">매일 %1$s에 %2$s 옷차림을 보내드려요</string>
+    <string name="alarm_blocked">폰 설정에서 맵시 알림을 허용하면 켤 수 있어요</string>
+    <string name="done">완료</string>
+</resources>
